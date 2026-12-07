@@ -25,23 +25,27 @@
     <section class="card">
         <h2 class="card__title">Авторизация</h2>
 
-        <form class="form" id="loginForm" action="#" method="post">
+        <form class="form" id="loginForm" action="#" method="post" novalidate>
             <label class="form__label">
                 Логин:
-                <input class="form__input" type="text" name="login" required>
+                <input class="form__input" type="text" name="login">
+                <span class="form__error" id="loginError"></span>
             </label>
 
             <label class="form__label">
                 Пароль:
-                <input class="form__input" type="password" name="password" required>
+                <input class="form__input" type="password" name="password">
+                <span class="form__error" id="passwordError"></span>
             </label>
 
             <label class="form__label form__label_checkbox">
-                <input class="form__checkbox" type="checkbox" name="agreement" required>
+                <input class="form__checkbox" type="checkbox" name="agreement">
                 Согласие на обработку персональных данных
             </label>
+            <span class="form__error" id="agreementError"></span>
 
             <button type="submit" class="form__btn">Войти</button>
+            <p class="form__status" id="formStatus"></p>
         </form>
     </section>
 

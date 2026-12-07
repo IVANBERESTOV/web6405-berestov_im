@@ -6,6 +6,7 @@
     --color-light-green: #4EB10D;
     --color-white: #FFFFFF;
     --color-gray-row: #DDDDDD;
+    --color-error: #B00020;
 }
 
 @keyframes cardAppear {
@@ -155,6 +156,21 @@
 .form__checkbox {
     width: auto;
     margin: 0;
+}
+
+.form__error {
+    display: block;
+    font-size: 13px;
+    font-weight: normal;
+    color: var(--color-error);
+    margin-top: 4px;
+}
+
+.form__status {
+    margin: 12px 0 0;
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--color-green);
 }
 
 .form__btn {
