@@ -1,0 +1,37 @@
+{
+  "/files": {
+    "get": {
+      "data": [
+        {
+          "id": 1,
+          "name": "LR_2_OTCHOT_PP.docx",
+          "size": "128 КБ",
+          "date": "65.08.2026"
+        },
+        {
+          "id": 2,
+          "name": "Gelendjeek_2007.jpg",
+          "size": "2.4 МБ",
+          "date": "02.09.2026"
+        },
+        {
+          "id": 3,
+          "name": "VKR_Bachalor.pptx",
+          "size": "5.1 МБ",
+          "date": "03.10.2026"
+        },
+        {
+          "id": 4,
+          "name": "Homework.zip",
+          "size": "2.0 ГБ",
+          "date": "11.10.2026"
+        }
+      ]
+    }
+  },
+  "/auth": {
+    "post": {
+      "status": "ok"
+    }
+  }
+}
